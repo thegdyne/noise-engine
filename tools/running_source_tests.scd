@@ -43,9 +43,9 @@ SystemClock.sched(secs + 1.0, { ~probeMove.(1.0); nil });
 )
 
 (
-var init   = "/Users/garethmillar/repos/noise-engine/supercollider/init.scd";
-var sauce  = "/Users/garethmillar/repos/noise-engine/supercollider/core/mod_sauce_of_grav.scd";
-var runner = "/Users/garethmillar/repos/noise-engine/tools/sauce_of_grav_test_v14_runner.scd";
+var init   = "~/repos/noise-engine/supercollider/init.scd".standardizePath;
+var sauce  = "~/repos/noise-engine/supercollider/core/mod_sauce_of_grav.scd".standardizePath;
+var runner = "~/repos/noise-engine/tools/sauce_of_grav_test_v14_runner.scd".standardizePath;
 
 ["init exists", File.exists(init)].postln;
 ["sauce exists", File.exists(sauce)].postln;
@@ -78,9 +78,9 @@ s.boot;
 
 
 (
-var init   = "/Users/garethmillar/repos/noise-engine/supercollider/init.scd";
-var sauce  = "/Users/garethmillar/repos/noise-engine/supercollider/core/mod_sauce_of_grav.scd";
-var runner = "/Users/garethmillar/repos/noise-engine/tools/sauce_of_grav_test_v14_1_runner.scd";
+var init   = "~/repos/noise-engine/supercollider/init.scd".standardizePath;
+var sauce  = "~/repos/noise-engine/supercollider/core/mod_sauce_of_grav.scd".standardizePath;
+var runner = "~/repos/noise-engine/tools/sauce_of_grav_test_v14_1_runner.scd".standardizePath;
 
 SystemClock.clear;
 TempoClock.default.clear;
