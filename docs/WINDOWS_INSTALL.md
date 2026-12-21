@@ -200,7 +200,7 @@ s.options.outDevice = "WASAPI : Speakers (Realtek(R) Audio)";  // Option 3
 
 **Fix:** Make sure your prompt shows `(venv)` at the start:
 ```
-(venv) PS C:\Users\brook\noise-engine>
+(venv) PS C:\Users\you\noise-engine>
 ```
 
 If it doesn't, you're not in the venv. Re-run the activation command.
@@ -241,11 +241,11 @@ Add to your PowerShell profile (`notepad $PROFILE`):
 
 ```powershell
 function runnoise {
-    python "C:\Users\brook\noise-engine\src\main.py"
+    python "C:\Users\you\noise-engine\src\main.py"
 }
 
 function scinit {
-    & "C:\Program Files\SuperCollider-3.13.0\scide.exe" "C:\Users\brook\noise-engine\supercollider\init.scd"
+    & "C:\Program Files\SuperCollider-3.13.0\scide.exe" "C:\Users\you\noise-engine\supercollider\init.scd"
 }
 ```
 
